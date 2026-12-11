@@ -1,9 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="-14 -14 28 28">
-<defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.4"/></filter></defs>
+<defs><filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.2"/></filter></defs>
 <g transform="scale(1.0)">
-<path d="M0,-11 Q2.4,-2.4 11,0 Q2.4,2.4 0,11 Q-2.4,2.4 -11,0 Q-2.4,-2.4 0,-11Z" fill="#ffb4a2" filter="url(#glow)"/>
-<path d="M0,-11 Q2.4,-2.4 11,0 Q2.4,2.4 0,11 Q-2.4,2.4 -11,0 Q-2.4,-2.4 0,-11Z" fill="#ffe0d8" stroke="#ffb4a2" stroke-width=".6" stroke-linejoin="round"/>
-<g fill="#ffb4a2"><circle cx="6.82" cy="6.82" r="1"/><circle cx="-6.82" cy="6.82" r="1"/><circle cx="6.82" cy="-6.82" r="1"/><circle cx="-6.82" cy="-6.82" r="1"/></g>
-<circle r="1.6" fill="#ffb4a2"/>
+<path d="M0,-11 Q1.5,-1.5 6,0 Q1.5,1.5 0,11 Q-1.5,1.5 -6,0 Q-1.5,-1.5 0,-11Z" fill="#ff9aa5" filter="url(#glow)"/>
+<path d="M0,-11 Q1.5,-1.5 6,0 Q1.5,1.5 0,11 Q-1.5,1.5 -6,0 Q-1.5,-1.5 0,-11Z" fill="#ff9aa5" filter="url(#glow)"/>
+<path d="M0,-11 Q1.5,-1.5 6,0 Q1.5,1.5 0,11 Q-1.5,1.5 -6,0 Q-1.5,-1.5 0,-11Z" fill="#ffe0e4"/>
 </g>
 </svg>

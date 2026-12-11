@@ -51,8 +51,7 @@ function spawnBurst(time) {
   bursts.push({
     x: Math.random() * canvas.width,
     y: Math.random() * canvas.height,
-    radius: 30 + Math.random() * 40,
-    rotation: Math.random() * Math.PI,
+    radius: 40 + Math.random() * 50,
     startedAt: time,
   });
   nextBurstAt = time + 2500 + Math.random() * 5000;
@@ -60,32 +59,19 @@ function spawnBurst(time) {
 
 function drawBurst(burst, progress) {
   const fade = (1 - progress) ** 2;
-  const spread = 1 - (1 - progress) ** 3;
-  const { x, y, radius, rotation } = burst;
+  const radius = burst.radius * (1 - (1 - progress) ** 3);
+  if (radius < 1) return;
 
-  const glow = ctx.createRadialGradient(x, y, 0, x, y, radius * 0.5);
-  glow.addColorStop(0, `rgba(${starRgb}, ${0.9 * fade})`);
-  glow.addColorStop(1, `rgba(${starRgb}, 0)`);
-  ctx.fillStyle = glow;
+  const shell = ctx.createRadialGradient(burst.x, burst.y, 0, burst.x, burst.y, radius);
+  shell.addColorStop(0, `rgba(${starRgb}, 0)`);
+  shell.addColorStop(0.65, `rgba(${starRgb}, ${0.06 * fade})`);
+  shell.addColorStop(0.9, `rgba(${starRgb}, ${0.45 * fade})`);
+  shell.addColorStop(1, `rgba(${starRgb}, 0)`);
+
+  ctx.fillStyle = shell;
   ctx.beginPath();
-  ctx.arc(x, y, radius * 0.5, 0, Math.PI * 2);
+  ctx.arc(burst.x, burst.y, radius, 0, Math.PI * 2);
   ctx.fill();
-
-  ctx.strokeStyle = `rgba(${starRgb}, ${0.6 * fade})`;
-  ctx.lineWidth = 1.5;
-  ctx.beginPath();
-  ctx.arc(x, y, radius * spread, 0, Math.PI * 2);
-  ctx.stroke();
-
-  ctx.lineWidth = 1;
-  ctx.beginPath();
-  for (let ray = 0; ray < 4; ray++) {
-    const angle = rotation + (ray * Math.PI) / 2;
-    const length = radius * 1.3 * spread;
-    ctx.moveTo(x + Math.cos(angle) * 3, y + Math.sin(angle) * 3);
-    ctx.lineTo(x + Math.cos(angle) * length, y + Math.sin(angle) * length);
-  }
-  ctx.stroke();
 }
 
 function drawBursts(time) {
