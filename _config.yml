@@ -1,2 +1,8 @@
 title: clarinda montilla
 description: MSc astronomy student, University of Canterbury
+
+exclude:
+  - tools
+  - Gemfile
+  - Gemfile.lock
+  - README.md

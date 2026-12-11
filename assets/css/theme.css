@@ -1,0 +1,35 @@
+:root {
+  color-scheme: dark;
+  --text: white;
+  --hover: white;
+  --light: #ffb4a2;
+  --mid: #f0654f;
+  --dim: #d9604f;
+  --page-bg: linear-gradient(to bottom, #2a0a0e, #5a1620 25%, #40101a 60%, #1e060a);
+  --header-bg: rgba(30, 6, 10, 0.88);
+  --wash: rgba(30, 6, 10, 0.35);
+  --home-wash: linear-gradient(to bottom, rgba(30, 6, 10, 0) 40%, rgba(30, 6, 10, 0.8));
+  --img-bg: rgba(0, 0, 0, 0.25);
+  --shadow: rgba(30, 6, 10, 0.9);
+  --star-rgb: 255, 236, 230;
+  --loader-bg: #2a0a0e;
+  --loader-fg: #ffb4a2;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --text: #3a1218;
+  --hover: #2a0a0e;
+  --light: #c92f3f;
+  --mid: #e2552b;
+  --dim: #c9483f;
+  --page-bg: linear-gradient(to bottom, #fff5f2, #ffe0d6 25%, #fff0eb 60%, #ffd2c4);
+  --header-bg: rgba(255, 245, 242, 0.92);
+  --wash: rgba(255, 245, 242, 0.25);
+  --home-wash: linear-gradient(to bottom, rgba(255, 245, 242, 0.6), rgba(255, 245, 242, 0.88) 75%);
+  --img-bg: rgba(201, 47, 63, 0.08);
+  --shadow: rgba(255, 245, 242, 0.9);
+  --star-rgb: 201, 47, 63;
+  --loader-bg: #fff5f2;
+  --loader-fg: #c92f3f;
+}

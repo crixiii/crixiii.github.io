@@ -15,8 +15,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans&family=Carlito:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <!-- <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
-  <link rel="icon" type="image/png" href="{{ '/assets/favicon.png' | relative_url }}"> -->
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/theme.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 {% assign banner_path = nil %}
@@ -32,6 +32,8 @@
   {% endfor %}
 {% endif %}
 <body class="{{ page.class }}{% if banner_path %} has-banner{% endif %}">
+  {% include loader.html %}
+  <script src="{{ '/assets/js/loader.js' | relative_url }}"></script>
   <canvas id="stars"></canvas>
 
   <header>
@@ -41,16 +43,47 @@
       <a href="{{ '/about/' | relative_url }}" {% if page.url == '/about/' %}class="current"{% endif %}>about me</a>
       <a href="{{ '/research/' | relative_url }}" {% if page.url == '/research/' %}class="current"{% endif %}>research</a>
       <button class="theme-toggle" id="theme-toggle" type="button" aria-label="switch to light mode" aria-pressed="false" title="switch between dark and light">
-        <svg class="icon-sun" viewBox="0 0 16 16" aria-hidden="true"><rect x="7" y="1" width="2" height="1"/><rect x="7" y="2" width="2" height="1"/><rect x="3" y="3" width="1" height="1"/><rect x="12" y="3" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="11" y="4" width="1" height="1"/><rect x="6" y="5" width="4" height="1"/><rect x="5" y="6" width="6" height="1"/><rect x="1" y="7" width="2" height="1"/><rect x="5" y="7" width="6" height="1"/><rect x="13" y="7" width="2" height="1"/><rect x="1" y="8" width="2" height="1"/><rect x="5" y="8" width="6" height="1"/><rect x="13" y="8" width="2" height="1"/><rect x="5" y="9" width="6" height="1"/><rect x="6" y="10" width="4" height="1"/><rect x="4" y="11" width="1" height="1"/><rect x="11" y="11" width="1" height="1"/><rect x="3" y="12" width="1" height="1"/><rect x="12" y="12" width="1" height="1"/><rect x="7" y="13" width="2" height="1"/><rect x="7" y="14" width="2" height="1"/></svg>
-        <svg class="icon-moon" viewBox="0 0 16 16" aria-hidden="true"><rect x="6" y="2" width="2" height="1"/><rect x="4" y="3" width="3" height="1"/><rect x="3" y="4" width="3" height="1"/><rect x="2" y="5" width="4" height="1"/><rect x="2" y="6" width="4" height="1"/><rect x="2" y="7" width="4" height="1"/><rect x="2" y="8" width="4" height="1"/><rect x="2" y="9" width="5" height="1"/><rect x="2" y="10" width="6" height="1"/><rect x="2" y="11" width="7" height="1"/><rect x="3" y="12" width="10" height="1"/><rect x="4" y="13" width="8" height="1"/><rect x="6" y="14" width="4" height="1"/></svg>
+        <svg class="icon-sun" viewBox="0 0 16 16" aria-hidden="true"><rect x="7" y="1" width="2" height="1"/>
+          <rect x="7" y="2" width="2" height="1"/>
+          <rect x="3" y="3" width="1" height="1"/>
+          <rect x="12" y="3" width="1" height="1"/>
+          <rect x="4" y="4" width="1" height="1"/>
+          <rect x="11" y="4" width="1" height="1"/>
+          <rect x="6" y="5" width="4" height="1"/>
+          <rect x="5" y="6" width="6" height="1"/>
+          <rect x="1" y="7" width="2" height="1"/>
+          <rect x="5" y="7" width="6" height="1"/>
+          <rect x="13" y="7" width="2" height="1"/>
+          <rect x="1" y="8" width="2" height="1"/>
+          <rect x="5" y="8" width="6" height="1"/>
+          <rect x="13" y="8" width="2" height="1"/>
+          <rect x="5" y="9" width="6" height="1"/>
+          <rect x="6" y="10" width="4" height="1"/>
+          <rect x="4" y="11" width="1" height="1"/>
+          <rect x="11" y="11" width="1" height="1"/>
+          <rect x="3" y="12" width="1" height="1"/>
+          <rect x="12" y="12" width="1" height="1"/>
+          <rect x="7" y="13" width="2" height="1"/>
+          <rect x="7" y="14" width="2" height="1"/></svg>
+        <svg class="icon-moon" viewBox="0 0 16 16" aria-hidden="true"><rect x="6" y="2" width="2" height="1"/>
+          <rect x="4" y="3" width="3" height="1"/>
+          <rect x="3" y="4" width="3" height="1"/>
+          <rect x="2" y="5" width="4" height="1"/>
+          <rect x="2" y="6" width="4" height="1"/>
+          <rect x="2" y="7" width="4" height="1"/>
+          <rect x="2" y="8" width="4" height="1"/>
+          <rect x="2" y="9" width="5" height="1"/>
+          <rect x="2" y="10" width="6" height="1"/>
+          <rect x="2" y="11" width="7" height="1"/>
+          <rect x="3" y="12" width="10" height="1"/>
+          <rect x="4" y="13" width="8" height="1"/>
+          <rect x="6" y="14" width="4" height="1"/></svg>
       </button>
     </nav>
   </header>
 
   {% if banner_path %}
     <div class="banner" style="background-image: url('{{ banner_path | relative_url }}')"></div>
-  {% elsif banner_name %}
-    <!-- banner "{{ banner_name }}" not found in the site files -->
   {% endif %}
 
   <main class="{{ page.class }}">
