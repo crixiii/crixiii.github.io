@@ -8,20 +8,20 @@ PALETTE = {
     "dark": {
         "text": "white",
         "hover": "white",
-        "light": "#ff9aa5",
-        "mid": "#ee3b4f",
-        "dim": "#d23446",
+        "light": "#ffb4a2",
+        "mid": "#f0654f",
+        "dim": "#d9604f",
         "background": ["#2a0a0e", "#5a1620 25%", "#40101a 60%", "#1e060a"],
         "base": "30, 6, 10",
         "image_background": "rgba(0, 0, 0, 0.25)",
-        "star": "255, 226, 230",
+        "star": "255, 236, 230",
         "favicon_background": "#4a121c",
-        "cursor": {"glow": "#ff9aa5", "core": "#ffe0e4", "click": "#ffffff"},
+        "cursor": {"glow": "#ffb4a2", "core": "#ffe0d8", "click": "#ffffff"},
         "frb": {
-            "muted": "#e8a0a8",
-            "grid": "rgba(255, 154, 165, 0.14)",
-            "accent": "#ff9aa5",
-            "accent2": "#ff7fb0",
+            "muted": "#e8a395",
+            "grid": "rgba(255, 180, 162, 0.14)",
+            "accent": "#ffb4a2",
+            "accent2": "#ffc86b",
             "accent3": "#6fe3c1",
             "band": "#8a2f3c",
             "plot": "#2a0c12",
@@ -35,21 +35,21 @@ PALETTE = {
     "light": {
         "text": "#3a1218",
         "hover": "#2a0a0e",
-        "light": "#c9243a",
-        "mid": "#e0334a",
-        "dim": "#c92f42",
-        "background": ["#fff5f6", "#ffdfe2 25%", "#fff0f1 60%", "#ffcfd5"],
-        "base": "255, 245, 246",
-        "image_background": "rgba(201, 36, 58, 0.08)",
-        "star": "201, 36, 58",
-        "cursor": {"glow": "#e0334a", "core": "#c9243a", "click": "#7a1420"},
+        "light": "#c92f3f",
+        "mid": "#e2552b",
+        "dim": "#c9483f",
+        "background": ["#fff5f2", "#ffe0d6 25%", "#fff0eb 60%", "#ffd2c4"],
+        "base": "255, 245, 242",
+        "image_background": "rgba(201, 47, 63, 0.08)",
+        "star": "201, 47, 63",
+        "cursor": {"glow": "#e2552b", "core": "#c92f3f", "click": "#7a1420"},
         "frb": {
-            "muted": "#8a3a46",
-            "grid": "rgba(201, 36, 58, 0.14)",
-            "accent": "#c9243a",
-            "accent2": "#a3246b",
+            "muted": "#8a3a3f",
+            "grid": "rgba(201, 47, 63, 0.14)",
+            "accent": "#c92f3f",
+            "accent2": "#b8470a",
             "accent3": "#1b7f5c",
-            "band": "#ffc9d0",
+            "band": "#ffc9bd",
             "plot": "#fffaf8",
             "panel": "rgba(255, 255, 255, 0.7)",
             "field": "#ffffff",
@@ -60,7 +60,7 @@ PALETTE = {
     },
 }
 
-RAMP_STOPS = ["#1e0408", "#5a1620", "#a32a38", "#d62b3d", "#ff9aa5", "#fff6f2"]
+RAMP_STOPS = ["#1e0408", "#5a1620", "#a32a38", "#e2552b", "#ffa38a", "#fff6f2"]
 RAMP_SIZE = 15
 
 STARFISH_TIP_RADIUS = 44
